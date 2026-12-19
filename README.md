@@ -1,10 +1,16 @@
 # 呱叽的小池塘 · Guaji
 
-在浏览器里和一只毛绒青蛙玩耍。打开 dist/index.html 即可离线运行，无需账号或服务器。保留 dist 内的文件在同一目录。将 dist 整个目录交给静态网页托管服务即可部署。
+[下载互动版 guaji.html](https://github.com/Jay1023CN/guaji/releases/latest/download/guaji.html) · [下载桌宠包](https://github.com/Jay1023CN/guaji/releases/latest/download/guaji-pet.zip) · [社区投稿](https://github.com/legeling/awesome-codex-pet/pull/412)
+
+下载 guaji.html 后，用浏览器打开就能和呱叽玩。想把它装进支持 V2 格式的桌宠客户端，请下载桌宠包。
+
+## 从源码运行
+
+打开 dist/index.html 即可离线运行，无需账号或服务器。保留 dist 内的文件在同一目录。将 dist 整个目录交给静态网页托管服务即可部署。
 
 ![呱叽的九组动作](docs/preview.gif)
 
-[下载桌宠安装包](dist/guaji-pet.zip?raw=true) · [查看全部动作](docs/contact.png)
+[查看全部动作](docs/contact.png)
 
 ## 使用许可
 
