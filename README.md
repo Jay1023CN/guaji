@@ -1,8 +1,8 @@
 # 呱叽的小池塘 · Guaji
 
-[下载互动版 guaji.html](https://github.com/Jay1023CN/guaji/releases/latest/download/guaji.html) · [下载桌宠包](https://github.com/Jay1023CN/guaji/releases/latest/download/guaji-pet.zip) · [社区投稿](https://github.com/legeling/awesome-codex-pet/pull/412)
+[下载互动版 ZIP](https://github.com/Jay1023CN/guaji/raw/refs/heads/main/downloads/guaji-offline.zip) · [下载桌宠包](https://github.com/Jay1023CN/guaji/raw/refs/heads/main/dist/guaji-pet.zip) · [社区投稿](https://github.com/legeling/awesome-codex-pet/pull/412)
 
-下载 guaji.html 后，用浏览器打开就能和呱叽玩。想把它装进支持 V2 格式的桌宠客户端，请下载桌宠包。
+下载互动版并解压后，用浏览器打开 guaji.html 就能和呱叽玩。想把它装进支持 V2 格式的桌宠客户端，请下载桌宠包。
 
 ## 从源码运行
 
