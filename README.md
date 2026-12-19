@@ -1,38 +1,104 @@
-# 呱叽的小池塘 · Guaji
+![呱叽的小池塘 · Guaji，一只站在荷叶上朝你挥手的毛绒小青蛙](docs/pond/pond.png)
 
-[下载互动版 ZIP](https://github.com/Jay1023CN/guaji/raw/refs/heads/main/downloads/guaji-offline.zip) · [下载桌宠包](https://github.com/Jay1023CN/guaji/raw/refs/heads/main/dist/guaji-pet.zip) · [社区投稿](https://github.com/legeling/awesome-codex-pet/pull/412)
+<p align="center">
+  <strong>离线可玩</strong> · 9 组动作 · 16 个视线方向
+</p>
 
-下载互动版并解压后，用浏览器打开 guaji.html 就能和呱叽玩。想把它装进支持 V2 格式的桌宠客户端，请下载桌宠包。
+<p align="center">
+  <a href="https://github.com/Jay1023CN/guaji/raw/refs/heads/main/downloads/guaji-offline.zip"><img src="docs/pond/play.png" width="42%" alt="下载互动版 ZIP"></a>&nbsp;&nbsp;
+  <a href="https://github.com/Jay1023CN/guaji/raw/refs/heads/main/dist/guaji-pet.zip"><img src="docs/pond/pet.png" width="42%" alt="下载桌宠包 ZIP"></a>
+</p>
 
-## 从源码运行
+<p align="center">
+  <a href="#play">怎么玩</a>　·　<a href="#gallery">看动作</a>　·　<a href="#build">改代码</a>　·　<a href="#license">授权</a>
+</p>
 
-打开 dist/index.html 即可离线运行，无需账号或服务器。保留 dist 内的文件在同一目录。将 dist 整个目录交给静态网页托管服务即可部署。
+<p align="center">鼠标一靠近，毛绒小青蛙就抬眼看你。</p>
 
-![呱叽的九组动作](docs/preview.gif)
+**想逗它玩？** [下载互动版](https://github.com/Jay1023CN/guaji/raw/refs/heads/main/downloads/guaji-offline.zip)，解压后用浏览器打开 <code>guaji.html</code>。不用登录，断网也能玩。
 
-[查看全部动作](docs/contact.png)
+**想让它陪你工作？** [下载桌宠包](https://github.com/Jay1023CN/guaji/raw/refs/heads/main/dist/guaji-pet.zip)，在支持 V2 格式的客户端中导入。客户端决定何时播放动作，下面的点按和拖动玩法仅在互动版中提供。
 
-## 使用许可
+<a id="play"></a>
 
-互动代码按 [MIT](LICENSE) 开源。呱叽形象、动画、预览图和桌宠包[仅限非商业使用](ASSETS-LICENSE.md)。商用代码时请替换这些素材。
+## 先摸摸头，再戳戳肚子
 
-## 玩法
+<p align="center">
+  <img src="docs/pond/gaze.gif" width="258" alt="光标绕着呱叽转了一圈，它的眼睛也跟着看向 16 个方向">
+  <br>
+  <sub>绕着它慢慢画个圈，看它能不能跟上。</sub>
+</p>
 
-- 鼠标靠近，呱叽会朝 16 个方向转头。
-- 轻点头部挥手，轻点肚子起跳。连点两下它会有点晕。
-- 按住半秒会撒娇。向左右拖动会跑，松手后跳一下。
-- 用下方按钮让它画画或仔细检查。声音默认关闭，打开后由浏览器现场合成。
-- 用 Tab 选中呱叽，回车挥手，左右键移动，上键跳跃。
-- 页面只接收自己窗口内的指针事件，不记录鼠标轨迹。系统开启减少动态效果时会关闭水波和自动动作。
+| 试试看 | 呱叽的反应 |
+| --- | --- |
+| 点一下头顶 | 歪头，眨眼，挥挥小手 |
+| 轻戳肚子 | 蹲低，举起双手，跳！ |
+| 快速连点两下 | 捧着脸犯晕，过一会儿又笑了 |
+| 按住半秒 | 两只小手攥在胸前，等你再摸一下 |
+| 按住左右拖动 | 迈开小短腿跟着跑，松手再蹦一下 |
 
-## 两种版本
+![互动版实拍，呱叽站在池塘中央，下面有挥手、跳跃、画画和检查四个按钮](docs/pond/app.png)
 
-互动规则在 dist/guaji.js。网页使用 8 列 11 行的透明 WebP 动画，单帧为 192 × 208。dist/guaji-pet.zip 包含 pet.json、spritesheet.webp 和素材许可，适合使用该格式的 V2 桌宠客户端。客户端根据自身规则触发动作，安装包不加载网页脚本。
+点 **画画**，看看它的眼睛怎么追着笔尖走。再点 **瞧一瞧**，它就托着下巴检查自己的作品。右上角可以打开声音，默认静音。
 
-## 打包离线版
+<details>
+<summary>用键盘玩，或让池塘安静一点</summary>
 
-在仓库目录运行 `python3 offline.py`，用浏览器打开生成的 guaji.html 即可。分享离线版时请一并保留许可文件。
+- 按 <kbd>Tab</kbd> 选中呱叽，按 <kbd>Enter</kbd> 挥手，按 <kbd>←</kbd> <kbd>→</kbd> 移动，按 <kbd>↑</kbd> 起跳。
+- 在系统中开启「减少动态效果」后重新打开页面，水波和自动待机动作会停下来，手动互动仍然可用。
+- 网页只响应窗口内的指针，不记录鼠标轨迹。声音由浏览器在本地合成。
 
-## 测试
+</details>
 
-用 Node.js 运行 `node test.cjs`。通过模拟指针事件检查视线方向、短按、长按、连点、拖动、边界和操作中断。
+<a id="gallery"></a>
+
+## 工作时画画，等你时搓手
+
+<p align="center">
+  <img src="docs/preview.gif" width="516" alt="呱叽的九组动作，发呆、打招呼、跳跃、向左跑、等待、向右跑、沮丧、画画和检查">
+</p>
+
+一张透明图里藏着 **73 帧动画**。其中 57 帧组成上面的九组动作，另有 16 帧负责转头。还多留了一张平视的脸，供客户端在静止时使用。
+
+<p align="center">
+  <a href="docs/contact.png">逐帧看动作</a>　·　<a href="dist/spritesheet.webp">查看原始图集</a>　·　<a href="https://github.com/legeling/awesome-codex-pet/pull/412">社区投稿</a>
+</p>
+
+<a id="build"></a>
+
+## 给呱叽换一句台词
+
+打开 [dist/guaji.js](dist/guaji.js)，在 <code>messages</code> 里把「呱，起飞！」改成你想说的话。保存后用浏览器打开 [dist/index.html](dist/index.html)，戳一下肚子就能看到新台词。
+
+<details>
+<summary>从源码运行、打包和测试</summary>
+
+```sh
+git clone https://github.com/Jay1023CN/guaji.git
+cd guaji
+```
+
+保留 `dist/` 里的文件在同一个目录，双击 `index.html` 即可运行。也可以把整个 `dist/` 部署到静态网站。
+
+| 想做什么 | 文件或命令 |
+| --- | --- |
+| 调整池塘配色和布局 | [dist/style.css](dist/style.css) |
+| 修改触摸、键盘和视线逻辑 | [dist/guaji.js](dist/guaji.js) |
+| 替换动作 | [dist/spritesheet.webp](dist/spritesheet.webp)，8 列 × 11 行，每格 192 × 208 像素 |
+| 生成单文件互动版 | `python3 offline.py`，在仓库根目录生成 `guaji.html` |
+| 检查互动逻辑 | `node test.cjs`，模拟视线、点按、拖动、边界和中断 |
+| 重建本页插图 | 先生成离线版，再按 [tools/pond.py](tools/pond.py) 文件开头的说明运行脚本 |
+
+打包网页时会嵌入现有的桌宠 ZIP。换了角色图集后，记得同时更新桌宠包里的图集和许可文件。
+
+</details>
+
+<a id="license"></a>
+
+## 带走呱叽之前
+
+**互动代码**按 [MIT](LICENSE) 开源，可以修改和商用。**呱叽的形象、动画、预览图和桌宠包**[仅限非商业使用](ASSETS-LICENSE.md)。如果要把代码用在商业项目里，请换成你有权商用的素材。
+
+<p align="center">
+  <sub>Jay1023CN　·　<a href="https://github.com/Jay1023CN/guaji/releases">版本记录</a>　·　<a href="https://github.com/Jay1023CN/guaji/issues">建议新动作</a></sub>
+</p>
